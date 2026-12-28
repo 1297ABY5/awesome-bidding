@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-21T10:02:36.169Z",
+  "checkedAt": "2026-12-28T10:49:12.996Z",
   "summary": {
-    "ok": 58,
-    "blocked": 1,
-    "dead": 1,
-    "unknown": 0
+    "ok": 57,
+    "blocked": 0,
+    "dead": 2,
+    "unknown": 1
   },
   "results": {
     "antvis--g6": {
@@ -93,9 +93,9 @@
     },
     "fb208--openbidkit-yibiao": {
       "url": "https://yibiao.pro",
-      "status": "ok",
-      "httpStatus": 200,
-      "error": null
+      "status": "unknown",
+      "httpStatus": 0,
+      "error": "CERT_HAS_EXPIRED"
     },
     "fighting41love--funnlp": {
       "url": "https://zhuanlan.zhihu.com/yangyangfuture",
@@ -141,8 +141,8 @@
     },
     "ifc-standard": {
       "url": "https://standards.buildingsmart.org/IFC/",
-      "status": "blocked",
-      "httpStatus": 403,
+      "status": "dead",
+      "httpStatus": 404,
       "error": null
     },
     "ifcopenshell--ifcopenshell": {
