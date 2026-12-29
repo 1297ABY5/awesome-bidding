@@ -6,12 +6,12 @@
 
 | 项目 | 说明 | 信息 |
 | --- | --- | --- |
-| [RAGFlow](https://ragflow.io/) | 带深度文档解析的 RAG 引擎，能直接吃 PDF/Word 做切片与检索，适合搭招标文件与法规库的问答系统。<br><sub>场景：招标文件条款问答与出处回链；法规库语义检索</sub> | 服务 · Python · Apache-2.0 · ★ 93.0k |
-| [Dify](https://dify.ai/) | 可视化的大模型应用编排平台，拖拽就能搭出「读招标文件 → 抽资格条件 → 生成响应清单」的工作流。<br><sub>场景：招标文件要点抽取工作流；标书合规自检助手</sub> | 服务 · TypeScript / Python · Apache-2.0（附加条款） · ★ 159.9k |
-| [LlamaIndex](https://docs.llamaindex.ai/) | 面向私有数据的检索增强框架，把招标文件、法规、历史标书建成可查询索引，是自建问答系统的常用起点。<br><sub>场景：企业历史标书知识库；法规条款按章检索</sub> | 库 · Python · MIT · ★ 52.7k |
-| [Apache ECharts](https://echarts.apache.org/) | 成熟的中文友好图表库，把中标金额、区域分布、竞争对手胜率做成看板，一小时能出可用原型。<br><sub>场景：中标数据统计看板；投标竞争格局分析图</sub> | 库 · TypeScript · Apache-2.0 · ★ 67.6k |
+| [RAGFlow](https://ragflow.io/) | 带深度文档解析的 RAG 引擎，能直接吃 PDF/Word 做切片与检索，适合搭招标文件与法规库的问答系统。<br><sub>场景：招标文件条款问答与出处回链；法规库语义检索</sub> | 服务 · Python · Apache-2.0 · ★ 96.1k |
+| [Dify](https://dify.ai/) | 可视化的大模型应用编排平台，拖拽就能搭出「读招标文件 → 抽资格条件 → 生成响应清单」的工作流。<br><sub>场景：招标文件要点抽取工作流；标书合规自检助手</sub> | 服务 · TypeScript / Python · Apache-2.0（附加条款） · ★ 163.9k |
+| [LlamaIndex](https://docs.llamaindex.ai/) | 面向私有数据的检索增强框架，把招标文件、法规、历史标书建成可查询索引，是自建问答系统的常用起点。<br><sub>场景：企业历史标书知识库；法规条款按章检索</sub> | 库 · Python · MIT · ★ 53.4k |
+| [Apache ECharts](https://echarts.apache.org/) | 成熟的中文友好图表库，把中标金额、区域分布、竞争对手胜率做成看板，一小时能出可用原型。<br><sub>场景：中标数据统计看板；投标竞争格局分析图</sub> | 库 · TypeScript · Apache-2.0 · ★ 68.1k |
 | [AntV G6](https://g6.antv.antgroup.com/) | 图可视化引擎，适合把「投标人—联系人—地址—中标项目」画成关系网络，围串标线索一眼看得出来。<br><sub>场景：投标人关联关系网络图；项目与供应商图谱</sub> | 库 · TypeScript · MIT · ★ 12.4k |
-| [funNLP](https://zhuanlan.zhihu.com/yangyangfuture) | 中文 NLP 资源总索引：词表、敏感词库、实体抽取工具、相似度算法与语料，做中文文本处理先翻这里。<br><sub>场景：找公司名、人名、地址识别的现成词表；挑一个句子相似度算法做标书查重</sub> | 资源 · Python · unknown · ★ 84.2k |
+| [funNLP](https://zhuanlan.zhihu.com/yangyangfuture) | 中文 NLP 资源总索引：词表、敏感词库、实体抽取工具、相似度算法与语料，做中文文本处理先翻这里。<br><sub>场景：找公司名、人名、地址识别的现成词表；挑一个句子相似度算法做标书查重</sub> | 资源 · Python · unknown · ★ 85.3k |
 
 ---
 
@@ -19,4 +19,4 @@
 
 <sub><a href="../../README.md">返回首页</a></sub>
 
-<sub>本页由 `npm run build` 生成，请勿手改。GitHub 元数据快照 2026-10-29。</sub>
+<sub>本页由 `npm run build` 生成，请勿手改。GitHub 元数据快照 2026-12-28。</sub>

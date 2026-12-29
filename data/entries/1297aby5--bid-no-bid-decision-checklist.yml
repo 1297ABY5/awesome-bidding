@@ -1,0 +1,19 @@
+name: Bid/No-Bid Decision Checklist
+category: learning
+kind: dataset
+repo: 1297ABY5/bid-no-bid-decision-checklist
+homepage: null
+license: MIT
+language: Markdown
+platform: [web]
+description: 投标前判断是否值得投的 Markdown 清单：先做 5 项一票否决检查，再对 12 项加权标准按 1–5 分打分，按阈值得出 GO、CONDITIONAL 或 NO-GO，并记录决策理由。
+tags: [投标决策, bid/no-bid, 清单, 模板]
+use_cases:
+  - 拿到招标文件后，先判断是否满足资格与强制要求
+  - 在多家投标机会之间比较加权得分，决定投入哪些
+featured: false
+order: 100
+added: 2026-12-29
+added_by: "@1297ABY5"
+notes: |
+  内容为英文，适用于各国招标与 RFP。阈值为默认值，可按自身情况调整。

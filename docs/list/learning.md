@@ -2,13 +2,14 @@
 
 > IFC 等标准规范、公开数据集、教程与课程、行业白皮书。
 
-共 **3** 个条目。英文名：Standards, Datasets & Learning。
+共 **4** 个条目。英文名：Standards, Datasets & Learning。
 
 | 项目 | 说明 | 信息 |
 | --- | --- | --- |
 | [IFC 标准（ISO 16739）](https://standards.buildingsmart.org/IFC/) | BIM 数据交换的国际标准，也是算量、模型审查、构件编码所有工作的共同语言；做 BIM 相关开发必须读一遍。<br><sub>场景：确认构件属性与类型的标准定义；制定模型交付与审查规则</sub> | 规范 · buildingSMART 许可 |
 | [OSArch 社区](https://osarch.org/) | 开源建筑与工程（AEC）领域的中立社区，汇集开源工具评测、项目索引与从业者讨论，找「有没有开源替代」先来这里。<br><sub>场景：查某个商业 BIM 软件有无开源替代；了解开源 AEC 工具生态全貌</sub> | 资源 · unknown |
-| [buildingSMART 认证样例数据](https://github.com/buildingSMART/Certification-datasets) | buildingSMART 官方 IFC 认证样例：各版本 schema、各格式的真实模型，测解析器就拿它当基准。<br><sub>场景：验证自研 IFC 解析器能否读全各版本；做 BIM 软件互操作性测试的对照样本</sub> | 数据集 · NOASSERTION · ★ 363 |
+| [buildingSMART 认证样例数据](https://github.com/buildingSMART/Certification-datasets) | buildingSMART 官方 IFC 认证样例：各版本 schema、各格式的真实模型，测解析器就拿它当基准。<br><sub>场景：验证自研 IFC 解析器能否读全各版本；做 BIM 软件互操作性测试的对照样本</sub> | 数据集 · NOASSERTION · ★ 384 |
+| [Bid/No-Bid Decision Checklist](https://github.com/1297ABY5/bid-no-bid-decision-checklist) | 投标前判断是否值得投的 Markdown 清单：先做 5 项一票否决检查，再对 12 项加权标准按 1–5 分打分，按阈值得出 GO、CONDITIONAL 或 NO-GO，并记录决策理由。<br><sub>场景：拿到招标文件后，先判断是否满足资格与强制要求；在多家投标机会之间比较加权得分，决定投入哪些</sub> | 数据集 · Markdown · MIT |
 
 ---
 
@@ -16,4 +17,4 @@
 
 <sub><a href="../../README.md">返回首页</a></sub>
 
-<sub>本页由 `npm run build` 生成，请勿手改。GitHub 元数据快照 2026-10-29。</sub>
+<sub>本页由 `npm run build` 生成，请勿手改。GitHub 元数据快照 2026-12-28。</sub>

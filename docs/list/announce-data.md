@@ -6,9 +6,9 @@
 
 | 项目 | 说明 | 信息 |
 | --- | --- | --- |
-| [Scrapy](https://scrapy.org/) | 成熟的 Python 爬虫框架，靠 Spider 与 Item Pipeline 组织采集流程，适合批量抓取招标公告列表页与详情页。<br><sub>场景：定时抓取省市交易中心公告列表；把公告正文结构化后入库</sub> | 库 · Python · BSD-3-Clause · ★ 65.1k |
-| [Playwright](https://playwright.dev/) | 跨浏览器自动化驱动，能等页面异步渲染完成再取内容；大量交易中心前端是 Vue/React 渲染，纯 HTTP 请求拿不到公告。<br><sub>场景：抓取前端异步渲染的公告详情；自动化走完查询表单再导出结果</sub> | 库 · TypeScript · Apache-2.0 · ★ 98.8k |
-| [Crawlee](https://crawlee.dev/) | 自带请求队列、自动重试、会话与代理轮换的采集框架，适合要长期跑、规模上千个站点或页面的采集任务。<br><sub>场景：多站点公告持续采集并断点续跑；请求指纹与代理策略统一管理</sub> | 库 · TypeScript · Apache-2.0 · ★ 26.3k |
+| [Scrapy](https://scrapy.org/) | 成熟的 Python 爬虫框架，靠 Spider 与 Item Pipeline 组织采集流程，适合批量抓取招标公告列表页与详情页。<br><sub>场景：定时抓取省市交易中心公告列表；把公告正文结构化后入库</sub> | 库 · Python · BSD-3-Clause · ★ 66.0k |
+| [Playwright](https://playwright.dev/) | 跨浏览器自动化驱动，能等页面异步渲染完成再取内容；大量交易中心前端是 Vue/React 渲染，纯 HTTP 请求拿不到公告。<br><sub>场景：抓取前端异步渲染的公告详情；自动化走完查询表单再导出结果</sub> | 库 · TypeScript · Apache-2.0 · ★ 103.7k |
+| [Crawlee](https://crawlee.dev/) | 自带请求队列、自动重试、会话与代理轮换的采集框架，适合要长期跑、规模上千个站点或页面的采集任务。<br><sub>场景：多站点公告持续采集并断点续跑；请求指纹与代理策略统一管理</sub> | 库 · TypeScript · Apache-2.0 · ★ 26.9k |
 
 ---
 
@@ -16,4 +16,4 @@
 
 <sub><a href="../../README.md">返回首页</a></sub>
 
-<sub>本页由 `npm run build` 生成，请勿手改。GitHub 元数据快照 2026-10-29。</sub>
+<sub>本页由 `npm run build` 生成，请勿手改。GitHub 元数据快照 2026-12-28。</sub>

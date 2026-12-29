@@ -1,8 +1,8 @@
 {
   "generator": "awesome-bidding",
-  "dataUpdatedAt": "2026-10-29",
+  "dataUpdatedAt": "2026-12-28",
   "contentLicense": "CC0-1.0",
-  "total": 60,
+  "total": 61,
   "categories": [
     {
       "slug": "announce-data",
@@ -98,7 +98,7 @@
       "en": "Standards, Datasets & Learning",
       "order": 120,
       "desc": "IFC 等标准规范、公开数据集、教程与课程、行业白皮书。",
-      "count": 3
+      "count": 4
     }
   ],
   "entries": [
@@ -130,8 +130,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 26285,
-      "lastPush": "2026-10-29"
+      "stars": 26864,
+      "lastPush": "2026-12-28"
     },
     {
       "id": "microsoft--playwright",
@@ -161,8 +161,8 @@
       ],
       "archived": false,
       "featured": true,
-      "stars": 98775,
-      "lastPush": "2026-10-29"
+      "stars": 103681,
+      "lastPush": "2026-12-28"
     },
     {
       "id": "scrapy--scrapy",
@@ -192,8 +192,8 @@
       ],
       "archived": false,
       "featured": true,
-      "stars": 65108,
-      "lastPush": "2026-10-28"
+      "stars": 66048,
+      "lastPush": "2026-12-26"
     },
     {
       "id": "plutext--docx4j",
@@ -223,8 +223,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 2387,
-      "lastPush": "2026-10-29"
+      "stars": 2389,
+      "lastPush": "2026-12-27"
     },
     {
       "id": "open-xml-templating--docxtemplater",
@@ -255,8 +255,8 @@
       ],
       "archived": false,
       "featured": true,
-      "stars": 3644,
-      "lastPush": "2026-10-15"
+      "stars": 3663,
+      "lastPush": "2026-12-23"
     },
     {
       "id": "mwilliamson--mammoth-js",
@@ -287,8 +287,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 6335,
-      "lastPush": "2026-10-16"
+      "stars": 6373,
+      "lastPush": "2026-12-13"
     },
     {
       "id": "fb208--openbidkit-yibiao",
@@ -318,8 +318,8 @@
       ],
       "archived": false,
       "featured": true,
-      "stars": 3239,
-      "lastPush": "2026-10-29"
+      "stars": 3610,
+      "lastPush": "2026-12-28"
     },
     {
       "id": "python-openxml--python-docx",
@@ -349,7 +349,7 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 5752,
+      "stars": 5805,
       "lastPush": "2026-08-01"
     },
     {
@@ -377,8 +377,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 2504,
-      "lastPush": "2026-10-26"
+      "stars": 2529,
+      "lastPush": "2026-12-14"
     },
     {
       "id": "mozman--ezdxf",
@@ -407,8 +407,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 1499,
-      "lastPush": "2026-10-27"
+      "stars": 1620,
+      "lastPush": "2026-12-28"
     },
     {
       "id": "freecad--freecad",
@@ -437,8 +437,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 34903,
-      "lastPush": "2026-10-29"
+      "stars": 37077,
+      "lastPush": "2026-12-28"
     },
     {
       "id": "librecad--librecad",
@@ -467,8 +467,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 6523,
-      "lastPush": "2026-10-29"
+      "stars": 6766,
+      "lastPush": "2026-12-28"
     },
     {
       "id": "mlightcad--cad-viewer",
@@ -496,8 +496,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 1212,
-      "lastPush": "2026-10-28"
+      "stars": 1389,
+      "lastPush": "2026-12-28"
     },
     {
       "id": "open-cascade-sas--occt",
@@ -526,8 +526,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 3087,
-      "lastPush": "2026-10-20"
+      "stars": 3359,
+      "lastPush": "2026-12-24"
     },
     {
       "id": "thatopen--engine",
@@ -554,8 +554,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 721,
-      "lastPush": "2026-10-22"
+      "stars": 796,
+      "lastPush": "2026-12-21"
     },
     {
       "id": "thatopen--engine-web-ifc",
@@ -583,8 +583,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 1079,
-      "lastPush": "2026-10-29"
+      "stars": 1134,
+      "lastPush": "2026-12-28"
     },
     {
       "id": "evolsb--claude-legal-skill",
@@ -611,7 +611,7 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 487,
+      "stars": 546,
       "lastPush": "2026-07-23"
     },
     {
@@ -642,8 +642,8 @@
       ],
       "archived": false,
       "featured": true,
-      "stars": 2977,
-      "lastPush": "2026-10-26"
+      "stars": 3006,
+      "lastPush": "2026-12-27"
     },
     {
       "id": "hankcs--hanlp",
@@ -673,8 +673,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 36531,
-      "lastPush": "2026-10-25"
+      "stars": 36565,
+      "lastPush": "2026-12-28"
     },
     {
       "id": "fxsjy--jieba",
@@ -702,7 +702,7 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 35223,
+      "stars": 35275,
       "lastPush": "2024-08-21"
     },
     {
@@ -733,7 +733,7 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 4974,
+      "stars": 4967,
       "lastPush": "2026-02-14"
     },
     {
@@ -762,7 +762,7 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 375,
+      "stars": 520,
       "lastPush": "2026-10-19"
     },
     {
@@ -792,8 +792,8 @@
       ],
       "archived": false,
       "featured": true,
-      "stars": 2905,
-      "lastPush": "2026-10-28"
+      "stars": 3146,
+      "lastPush": "2026-12-28"
     },
     {
       "id": "datadrivenconstruction--openconstructionerp",
@@ -822,8 +822,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 1066,
-      "lastPush": "2026-10-29"
+      "stars": 1767,
+      "lastPush": "2026-12-28"
     },
     {
       "id": "antvis--g6",
@@ -850,8 +850,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 12359,
-      "lastPush": "2026-10-27"
+      "stars": 12445,
+      "lastPush": "2026-12-24"
     },
     {
       "id": "apache--echarts",
@@ -878,8 +878,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 67627,
-      "lastPush": "2026-10-13"
+      "stars": 68068,
+      "lastPush": "2026-12-27"
     },
     {
       "id": "langgenius--dify",
@@ -909,8 +909,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 159862,
-      "lastPush": "2026-10-29"
+      "stars": 163862,
+      "lastPush": "2026-12-28"
     },
     {
       "id": "fighting41love--funnlp",
@@ -936,7 +936,7 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 84240,
+      "stars": 85288,
       "lastPush": "2024-05-10"
     },
     {
@@ -967,8 +967,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 52721,
-      "lastPush": "2026-10-26"
+      "stars": 53415,
+      "lastPush": "2026-12-22"
     },
     {
       "id": "infiniflow--ragflow",
@@ -997,8 +997,8 @@
       ],
       "archived": false,
       "featured": true,
-      "stars": 93045,
-      "lastPush": "2026-10-29"
+      "stars": 96096,
+      "lastPush": "2026-12-28"
     },
     {
       "id": "camelot-dev--camelot",
@@ -1027,8 +1027,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 3841,
-      "lastPush": "2026-10-26"
+      "stars": 3865,
+      "lastPush": "2026-12-27"
     },
     {
       "id": "docling-project--docling",
@@ -1058,8 +1058,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 69780,
-      "lastPush": "2026-10-29"
+      "stars": 72523,
+      "lastPush": "2026-12-27"
     },
     {
       "id": "renoyuan--easyofd",
@@ -1087,7 +1087,7 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 439,
+      "stars": 435,
       "lastPush": "2026-06-11"
     },
     {
@@ -1115,8 +1115,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 901,
-      "lastPush": "2026-07-12"
+      "stars": 909,
+      "lastPush": "2026-11-12"
     },
     {
       "id": "vikparuchuri--marker",
@@ -1145,8 +1145,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 40686,
-      "lastPush": "2026-10-22"
+      "stars": 41361,
+      "lastPush": "2026-12-23"
     },
     {
       "id": "opendatalab--mineru",
@@ -1177,8 +1177,8 @@
       ],
       "archived": false,
       "featured": true,
-      "stars": 82714,
-      "lastPush": "2026-10-28"
+      "stars": 87732,
+      "lastPush": "2026-12-28"
     },
     {
       "id": "dltech21--ofd-js",
@@ -1205,7 +1205,7 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 344,
+      "stars": 347,
       "lastPush": "2024-08-13"
     },
     {
@@ -1236,8 +1236,8 @@
       ],
       "archived": false,
       "featured": true,
-      "stars": 91901,
-      "lastPush": "2026-09-16"
+      "stars": 95084,
+      "lastPush": "2026-12-03"
     },
     {
       "id": "mozilla--pdf-js",
@@ -1265,8 +1265,8 @@
       ],
       "archived": false,
       "featured": true,
-      "stars": 54059,
-      "lastPush": "2026-10-28"
+      "stars": 54328,
+      "lastPush": "2026-12-28"
     },
     {
       "id": "jsvine--pdfplumber",
@@ -1295,8 +1295,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 10853,
-      "lastPush": "2026-10-15"
+      "stars": 11001,
+      "lastPush": "2026-11-21"
     },
     {
       "id": "pymupdf--pymupdf",
@@ -1325,8 +1325,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 11013,
-      "lastPush": "2026-10-28"
+      "stars": 11399,
+      "lastPush": "2026-12-27"
     },
     {
       "id": "kaifangqian--kaifangqian-base",
@@ -1353,7 +1353,7 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 523,
+      "stars": 541,
       "lastPush": "2026-03-26"
     },
     {
@@ -1384,8 +1384,8 @@
       ],
       "archived": false,
       "featured": true,
-      "stars": 6176,
-      "lastPush": "2026-06-30"
+      "stars": 6205,
+      "lastPush": "2026-12-22"
     },
     {
       "id": "freeleepm--mini-contract",
@@ -1413,8 +1413,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 325,
-      "lastPush": "2026-10-11"
+      "stars": 336,
+      "lastPush": "2026-12-27"
     },
     {
       "id": "trisia--ofdrw",
@@ -1444,8 +1444,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 1891,
-      "lastPush": "2026-10-24"
+      "stars": 1915,
+      "lastPush": "2026-12-28"
     },
     {
       "id": "cesiumgs--cesium",
@@ -1472,8 +1472,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 15889,
-      "lastPush": "2026-10-28"
+      "stars": 16145,
+      "lastPush": "2026-12-25"
     },
     {
       "id": "openlayers--openlayers",
@@ -1500,8 +1500,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 12639,
-      "lastPush": "2026-10-26"
+      "stars": 12715,
+      "lastPush": "2026-12-27"
     },
     {
       "id": "qgis--qgis",
@@ -1530,8 +1530,37 @@
       ],
       "archived": false,
       "featured": true,
-      "stars": 14735,
-      "lastPush": "2026-10-29"
+      "stars": 15061,
+      "lastPush": "2026-12-28"
+    },
+    {
+      "id": "1297aby5--bid-no-bid-decision-checklist",
+      "name": "Bid/No-Bid Decision Checklist",
+      "category": "learning",
+      "kind": "dataset",
+      "repo": "1297ABY5/bid-no-bid-decision-checklist",
+      "homepage": null,
+      "url": "https://github.com/1297ABY5/bid-no-bid-decision-checklist",
+      "license": "MIT",
+      "language": "Markdown",
+      "platform": [
+        "web"
+      ],
+      "description": "投标前判断是否值得投的 Markdown 清单：先做 5 项一票否决检查，再对 12 项加权标准按 1–5 分打分，按阈值得出 GO、CONDITIONAL 或 NO-GO，并记录决策理由。",
+      "tags": [
+        "投标决策",
+        "bid/no-bid",
+        "清单",
+        "模板"
+      ],
+      "use_cases": [
+        "拿到招标文件后，先判断是否满足资格与强制要求",
+        "在多家投标机会之间比较加权得分，决定投入哪些"
+      ],
+      "archived": false,
+      "featured": false,
+      "stars": null,
+      "lastPush": null
     },
     {
       "id": "buildingsmart--certification-datasets",
@@ -1558,8 +1587,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 363,
-      "lastPush": "2026-09-04"
+      "stars": 384,
+      "lastPush": "2026-11-18"
     },
     {
       "id": "ifc-standard",
@@ -1641,8 +1670,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 2656,
-      "lastPush": "2026-10-29"
+      "stars": 3366,
+      "lastPush": "2026-12-27"
     },
     {
       "id": "ocrmypdf--ocrmypdf",
@@ -1672,8 +1701,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 35180,
-      "lastPush": "2026-10-25"
+      "stars": 35627,
+      "lastPush": "2026-12-27"
     },
     {
       "id": "qpdf--qpdf",
@@ -1703,8 +1732,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 5533,
-      "lastPush": "2026-09-26"
+      "stars": 5717,
+      "lastPush": "2026-12-25"
     },
     {
       "id": "sheetjs--sheetjs",
@@ -1735,7 +1764,7 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 36346,
+      "stars": 36336,
       "lastPush": "2024-04-18"
     },
     {
@@ -1763,8 +1792,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 22767,
-      "lastPush": "2026-10-29"
+      "stars": 32787,
+      "lastPush": "2026-12-28"
     },
     {
       "id": "bardsoftware--ganttproject",
@@ -1793,8 +1822,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 1117,
-      "lastPush": "2026-10-28"
+      "stars": 1139,
+      "lastPush": "2026-12-24"
     },
     {
       "id": "onlyoffice--documentserver",
@@ -1823,8 +1852,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 7059,
-      "lastPush": "2026-10-26"
+      "stars": 7238,
+      "lastPush": "2026-11-13"
     },
     {
       "id": "opf--openproject",
@@ -1853,8 +1882,8 @@
       ],
       "archived": false,
       "featured": true,
-      "stars": 16787,
-      "lastPush": "2026-10-29"
+      "stars": 18633,
+      "lastPush": "2026-12-28"
     },
     {
       "id": "redmine--redmine",
@@ -1883,8 +1912,8 @@
       ],
       "archived": false,
       "featured": false,
-      "stars": 6065,
-      "lastPush": "2026-10-29"
+      "stars": 6127,
+      "lastPush": "2026-12-28"
     }
   ]
 }

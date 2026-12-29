@@ -32,9 +32,9 @@
 ## 目录
 
 <!-- BEGIN GENERATED: stats -->
-**60** 个条目 · **12** 个分类 · **8** 种类型 · **12** 种语言
+**61** 个条目 · **12** 个分类 · **8** 种类型 · **13** 种语言
 
-<sub>本页表格由 `npm run build` 从 `data/entries/` 生成，请勿手改。数据快照 2026-10-29。</sub>
+<sub>本页表格由 `npm run build` 从 `data/entries/` 生成，请勿手改。数据快照 2026-12-28。</sub>
 <!-- END GENERATED: stats -->
 
 <!-- BEGIN GENERATED: catalog -->
@@ -51,7 +51,7 @@
 | [数据、AI 与检索](#数据ai-与检索) | 6 | LLM 应用框架、RAG、中文 NLP、向量检索、工程数据可视化。 |
 | [GIS 与空间数据](#gis-与空间数据) | 3 | 地图引擎、坐标转换、工地选址、地形与遥感。 |
 | [通用办公与文档工具](#通用办公与文档工具) | 5 | PDF 处理、OCR、Excel 表格、批量文件操作——投标日常的高频基建。 |
-| [标准、数据集与学习资源](#标准数据集与学习资源) | 3 | IFC 等标准规范、公开数据集、教程与课程、行业白皮书。 |
+| [标准、数据集与学习资源](#标准数据集与学习资源) | 4 | IFC 等标准规范、公开数据集、教程与课程、行业白皮书。 |
 <!-- END GENERATED: catalog -->
 
 ---
@@ -67,9 +67,9 @@
 
 | 项目 | 说明 | 信息 |
 | --- | --- | --- |
-| [Scrapy](https://scrapy.org/) | 成熟的 Python 爬虫框架，靠 Spider 与 Item Pipeline 组织采集流程，适合批量抓取招标公告列表页与详情页。 | 库 · Python · BSD-3-Clause · ★ 65.1k |
-| [Playwright](https://playwright.dev/) | 跨浏览器自动化驱动，能等页面异步渲染完成再取内容；大量交易中心前端是 Vue/React 渲染，纯 HTTP 请求拿不到公告。 | 库 · TypeScript · Apache-2.0 · ★ 98.8k |
-| [Crawlee](https://crawlee.dev/) | 自带请求队列、自动重试、会话与代理轮换的采集框架，适合要长期跑、规模上千个站点或页面的采集任务。 | 库 · TypeScript · Apache-2.0 · ★ 26.3k |
+| [Scrapy](https://scrapy.org/) | 成熟的 Python 爬虫框架，靠 Spider 与 Item Pipeline 组织采集流程，适合批量抓取招标公告列表页与详情页。 | 库 · Python · BSD-3-Clause · ★ 66.0k |
+| [Playwright](https://playwright.dev/) | 跨浏览器自动化驱动，能等页面异步渲染完成再取内容；大量交易中心前端是 Vue/React 渲染，纯 HTTP 请求拿不到公告。 | 库 · TypeScript · Apache-2.0 · ★ 103.7k |
+| [Crawlee](https://crawlee.dev/) | 自带请求队列、自动重试、会话与代理轮换的采集框架，适合要长期跑、规模上千个站点或页面的采集任务。 | 库 · TypeScript · Apache-2.0 · ★ 26.9k |
 
 <sub>共 3 个 · [分类详情](docs/list/announce-data.md)</sub>
 
@@ -79,17 +79,17 @@
 
 | 项目 | 说明 | 信息 |
 | --- | --- | --- |
-| [PDF.js](https://mozilla.github.io/pdf.js/) | 浏览器与 Node 端都能跑的 PDF 渲染与文本层抽取引擎，招标文件在线预览与文字检索的事实标准。 | 库 · JavaScript · Apache-2.0 · ★ 54.1k |
-| [MinerU](https://opendatalab.com/OpenSourceTools/MinerU) | 把 PDF 转成保留公式、表格与阅读顺序的 Markdown/JSON，扫描件走 OCR 链路，适合喂给大模型做招标文件问答。 | 库 · Python · AGPL-3.0 · ★ 82.7k |
-| [PaddleOCR](https://www.paddlepaddle.org.cn/paddle/paddleocr) | 中文场景最成熟的开源 OCR 之一，版面分析加快慢两档识别模型，能啃下扫描件、盖章页与拍照上传的资质证书。 | 库 · Python · Apache-2.0 · ★ 91.9k |
-| [pdfplumber](https://github.com/jsvine/pdfplumber) | 能拿到每个字符的坐标、字号与表格线，按位置还原版面；评标办法、报价表这类靠排版传意的页面必须用它。 | 库 · Python · MIT · ★ 10.9k |
-| [PyMuPDF](https://pymupdf.readthedocs.io/) | 速度极快的 PDF 解析与渲染库，一次遍历就能拿到文本块、图片、矢量图与页面像素，适合大批量招标文件预处理。 | 库 · Python · AGPL-3.0 · ★ 11.0k |
-| [Docling](https://docling-project.github.io/docling/) | IBM 开源的多格式文档解析器，PDF/Word/PPT/图片统一转成结构化 JSON，输出带页码与元素坐标，便于回链原文。 | 库 · Python · MIT · ★ 69.8k |
-| [Marker](https://github.com/VikParuchuri/marker) | 高精度的 PDF 转 Markdown 工具，表格与多栏版式还原效果好，适合把招标文件转成可检索、可喂模型的干净文本。 | 库 · Python · Apache-2.0 · ★ 40.7k |
-| [Camelot](https://camelot-py.readthedocs.io/) | 专攻 PDF 表格抽取，提供线框表与无框表两套策略，输出直接是 DataFrame，工程量清单与报价表首选。 | 库 · Python · MIT · ★ 3.8k |
-| [ofd.js](https://github.com/DLTech21/ofd.js) | 在浏览器里渲染 OFD 版式文件的 JS 组件，投标文件、电子发票的在线预览用得着。 | 库 · JavaScript · Apache-2.0 · ★ 344 |
-| [EasyOFD](https://github.com/renoyuan/easyofd) | 纯 Python 解析 OFD：ofd 转图片或 PDF，也能把 PDF、图片转成 ofd，适合服务端批量处理。 | 库 · Python · Apache-2.0 · ★ 439 |
-| [img2table](https://github.com/xavctn/img2table) | 走图像识别的表格抽取库，没有线框的扫描表格也能识别，正好补 Camelot 只吃有线框表的空白。 | 库 · Python · MIT · ★ 901 |
+| [PDF.js](https://mozilla.github.io/pdf.js/) | 浏览器与 Node 端都能跑的 PDF 渲染与文本层抽取引擎，招标文件在线预览与文字检索的事实标准。 | 库 · JavaScript · Apache-2.0 · ★ 54.3k |
+| [MinerU](https://opendatalab.com/OpenSourceTools/MinerU) | 把 PDF 转成保留公式、表格与阅读顺序的 Markdown/JSON，扫描件走 OCR 链路，适合喂给大模型做招标文件问答。 | 库 · Python · AGPL-3.0 · ★ 87.7k |
+| [PaddleOCR](https://www.paddlepaddle.org.cn/paddle/paddleocr) | 中文场景最成熟的开源 OCR 之一，版面分析加快慢两档识别模型，能啃下扫描件、盖章页与拍照上传的资质证书。 | 库 · Python · Apache-2.0 · ★ 95.1k |
+| [pdfplumber](https://github.com/jsvine/pdfplumber) | 能拿到每个字符的坐标、字号与表格线，按位置还原版面；评标办法、报价表这类靠排版传意的页面必须用它。 | 库 · Python · MIT · ★ 11.0k |
+| [PyMuPDF](https://pymupdf.readthedocs.io/) | 速度极快的 PDF 解析与渲染库，一次遍历就能拿到文本块、图片、矢量图与页面像素，适合大批量招标文件预处理。 | 库 · Python · AGPL-3.0 · ★ 11.4k |
+| [Docling](https://docling-project.github.io/docling/) | IBM 开源的多格式文档解析器，PDF/Word/PPT/图片统一转成结构化 JSON，输出带页码与元素坐标，便于回链原文。 | 库 · Python · MIT · ★ 72.5k |
+| [Marker](https://github.com/VikParuchuri/marker) | 高精度的 PDF 转 Markdown 工具，表格与多栏版式还原效果好，适合把招标文件转成可检索、可喂模型的干净文本。 | 库 · Python · Apache-2.0 · ★ 41.4k |
+| [Camelot](https://camelot-py.readthedocs.io/) | 专攻 PDF 表格抽取，提供线框表与无框表两套策略，输出直接是 DataFrame，工程量清单与报价表首选。 | 库 · Python · MIT · ★ 3.9k |
+| [ofd.js](https://github.com/DLTech21/ofd.js) | 在浏览器里渲染 OFD 版式文件的 JS 组件，投标文件、电子发票的在线预览用得着。 | 库 · JavaScript · Apache-2.0 · ★ 347 |
+| [EasyOFD](https://github.com/renoyuan/easyofd) | 纯 Python 解析 OFD：ofd 转图片或 PDF，也能把 PDF、图片转成 ofd，适合服务端批量处理。 | 库 · Python · Apache-2.0 · ★ 435 |
+| [img2table](https://github.com/xavctn/img2table) | 走图像识别的表格抽取库，没有线框的扫描表格也能识别，正好补 Camelot 只吃有线框表的空白。 | 库 · Python · MIT · ★ 909 |
 
 <sub>共 11 个 · [分类详情](docs/list/doc-parse.md)</sub>
 
@@ -99,11 +99,11 @@
 
 | 项目 | 说明 | 信息 |
 | --- | --- | --- |
-| [OpenBidKit 易标](https://yibiao.pro) | 开箱即用的 AI 写标书工具：素材知识库、逐章生成、标书查重与废标项检查，桌面端和网页都能跑。 | 应用 · JavaScript · AGPL-3.0 · ★ 3.2k |
-| [docxtemplater](https://docxtemplater.com/) | 用占位符把数据灌进 Word 模板，支持循环表格与条件段落，是批量生成投标函、承诺书、资格审查表的主力方案。 | 库 · JavaScript · MIT · ★ 3.6k |
+| [OpenBidKit 易标](https://yibiao.pro) | 开箱即用的 AI 写标书工具：素材知识库、逐章生成、标书查重与废标项检查，桌面端和网页都能跑。 | 应用 · JavaScript · AGPL-3.0 · ★ 3.6k |
+| [docxtemplater](https://docxtemplater.com/) | 用占位符把数据灌进 Word 模板，支持循环表格与条件段落，是批量生成投标函、承诺书、资格审查表的主力方案。 | 库 · JavaScript · MIT · ★ 3.7k |
 | [python-docx](https://python-docx.readthedocs.io/) | 读写 .docx 的标准库，能改样式、页眉页脚、目录与表格，适合在生成标书后做格式规整与字段替换。 | 库 · Python · MIT · ★ 5.8k |
 | [docx4j](https://www.docx4java.org/) | Java 生态里最完整的 Office Open XML 处理库，能直接 docx 转 PDF、做文档合并与域代码替换，适合已有 Java 后台的系统集成。 | 库 · Java · Apache-2.0 · ★ 2.4k |
-| [Mammoth](https://github.com/mwilliamson/mammoth.js) | 把 .docx 转成语义干净的 HTML，丢掉 Word 那堆杂乱样式，适合做标书在线预览与结构化抽取的前置步骤。 | 库 · JavaScript · BSD-2-Clause · ★ 6.3k |
+| [Mammoth](https://github.com/mwilliamson/mammoth.js) | 把 .docx 转成语义干净的 HTML，丢掉 Word 那堆杂乱样式，适合做标书在线预览与结构化抽取的前置步骤。 | 库 · JavaScript · BSD-2-Clause · ★ 6.4k |
 
 <sub>共 5 个 · [分类详情](docs/list/bid-doc.md)</sub>
 
@@ -113,9 +113,9 @@
 
 | 项目 | 说明 | 信息 |
 | --- | --- | --- |
-| [IfcOpenShell](https://ifcopenshell.org/) | IFC 模型的解析与几何计算引擎，内置 ifc5d 算量与构件量提取，是开源 BIM 算量路线绕不开的底座。 | 库 · C++ / Python · LGPL-3.0 · ★ 2.9k |
-| [OpenConstructionERP](https://openconstructionerp.com) | 开源施工 ERP：BOQ 清单、PDF/CAD/BIM 算量、成本数据匹配，自带 12 万条计价条目。 | 服务 · TypeScript · AGPL-3.0 · ★ 1.1k |
-| [DDC 建筑 AI 技能包](https://datadrivenconstruction.io/) | 221 个建筑行业 AI 技能：BIM 分析、成本估算、进度排期、文档比对，Claude Code 之类可直接加载。 | 技能 · Python · MIT · ★ 375 |
+| [IfcOpenShell](https://ifcopenshell.org/) | IFC 模型的解析与几何计算引擎，内置 ifc5d 算量与构件量提取，是开源 BIM 算量路线绕不开的底座。 | 库 · C++ / Python · LGPL-3.0 · ★ 3.1k |
+| [OpenConstructionERP](https://openconstructionerp.com) | 开源施工 ERP：BOQ 清单、PDF/CAD/BIM 算量、成本数据匹配，自带 12 万条计价条目。 | 服务 · TypeScript · AGPL-3.0 · ★ 1.8k |
+| [DDC 建筑 AI 技能包](https://datadrivenconstruction.io/) | 221 个建筑行业 AI 技能：BIM 分析、成本估算、进度排期、文档比对，Claude Code 之类可直接加载。 | 技能 · Python · MIT · ★ 520 |
 
 <sub>共 3 个 · [分类详情](docs/list/cost-quantity.md)</sub>
 
@@ -125,13 +125,13 @@
 
 | 项目 | 说明 | 信息 |
 | --- | --- | --- |
-| [That Open Engine](https://thatopen.com/) | 在浏览器里直接加载、剖切与浏览 IFC 模型的前端组件库，不需要装任何桌面软件就能给业主看模型。 | 库 · TypeScript · MIT · ★ 721 |
-| [FreeCAD](https://www.freecad.org/) | 参数化三维建模软件，BIM 工作台支持 IFC 导入导出，脚本接口完善，适合做施工方案与临时结构建模。 | 应用 · C++ / Python · LGPL-2.1 · ★ 34.9k |
-| [LibreCAD](https://librecad.org/) | 专注二维的开源 CAD，能读写 DXF，界面接近传统 CAD，用来量图、改图与出平面大样足够。 | 应用 · C++ · GPL-2.0 · ★ 6.5k |
-| [ezdxf](https://ezdxf.mozman.at/) | 纯 Python 的 DXF 读写库，可以批量改图层、统计图块与实体数量，也能在图纸上自动标注。 | 库 · Python · MIT · ★ 1.5k |
-| [Open CASCADE (OCCT)](https://dev.opencascade.org/) | 工业级三维几何内核，布尔运算、曲面与网格都成熟，多数开源 CAD/BIM 软件的底层都建在它上面。 | 库 · C++ · LGPL-2.1 · ★ 3.1k |
+| [That Open Engine](https://thatopen.com/) | 在浏览器里直接加载、剖切与浏览 IFC 模型的前端组件库，不需要装任何桌面软件就能给业主看模型。 | 库 · TypeScript · MIT · ★ 796 |
+| [FreeCAD](https://www.freecad.org/) | 参数化三维建模软件，BIM 工作台支持 IFC 导入导出，脚本接口完善，适合做施工方案与临时结构建模。 | 应用 · C++ / Python · LGPL-2.1 · ★ 37.1k |
+| [LibreCAD](https://librecad.org/) | 专注二维的开源 CAD，能读写 DXF，界面接近传统 CAD，用来量图、改图与出平面大样足够。 | 应用 · C++ · GPL-2.0 · ★ 6.8k |
+| [ezdxf](https://ezdxf.mozman.at/) | 纯 Python 的 DXF 读写库，可以批量改图层、统计图块与实体数量，也能在图纸上自动标注。 | 库 · Python · MIT · ★ 1.6k |
+| [Open CASCADE (OCCT)](https://dev.opencascade.org/) | 工业级三维几何内核，布尔运算、曲面与网格都成熟，多数开源 CAD/BIM 软件的底层都建在它上面。 | 库 · C++ · LGPL-2.1 · ★ 3.4k |
 | [web-ifc](https://thatopen.github.io/engine_web-ifc/demo) | 用 JavaScript 读写 IFC 的底层内核，速度接近原生；已收录的 That Open Engine 加载 IFC 就靠它。 | 库 · TypeScript · MPL-2.0 · ★ 1.1k |
-| [mlightcad CAD Viewer](https://mlightcad.com/cad-viewer/) | 纯浏览器的 DWG/DXF 查看与编辑器，不用后端转换、不用装 AutoCAD 就能打开图纸。 | 库 · TypeScript · MIT · ★ 1.2k |
+| [mlightcad CAD Viewer](https://mlightcad.com/cad-viewer/) | 纯浏览器的 DWG/DXF 查看与编辑器，不用后端转换、不用装 AutoCAD 就能打开图纸。 | 库 · TypeScript · MIT · ★ 1.4k |
 | [Astral3D](https://3d.astraljs.com) | 基于 Vue3 + Three.js 的国产三维引擎与编辑器，自带 BIM 轻量化、CAD 解析预览，中文文档齐全。 | 库 · JavaScript · Apache-2.0 · ★ 2.5k |
 
 <sub>共 8 个 · [分类详情](docs/list/bim-cad.md)</sub>
@@ -143,10 +143,10 @@
 | 项目 | 说明 | 信息 |
 | --- | --- | --- |
 | [datasketch](https://github.com/ekzhu/datasketch) | MinHash + LSH 的近似去重库，能把投标文件两两比对从 O(n²) 降到可接受规模，是做雷同检测的基础件。 | 库 · Python · MIT · ★ 3.0k |
-| [HanLP](https://hanlp.hankcs.com/) | 中文分词、词性与依存句法分析工具包，用来从招标文件里抽资格条件、评分项与实质性条款。 | 库 · Java / Python · Apache-2.0 · ★ 36.5k |
-| [jieba](https://github.com/fxsjy/jieba) | 轻量中文分词，装好即用、支持自定义词典，把「公开招标」「资格预审」这类行业词加进去就够日常文本分析。 | 库 · Python · MIT · ★ 35.2k |
+| [HanLP](https://hanlp.hankcs.com/) | 中文分词、词性与依存句法分析工具包，用来从招标文件里抽资格条件、评分项与实质性条款。 | 库 · Java / Python · Apache-2.0 · ★ 36.6k |
+| [jieba](https://github.com/fxsjy/jieba) | 轻量中文分词，装好即用、支持自定义词典，把「公开招标」「资格预审」这类行业词加进去就够日常文本分析。 | 库 · Python · MIT · ★ 35.3k |
 | [text2vec](https://github.com/shibing624/text2vec) | 中文文本向量与语义相似度工具箱，把句子编码成向量后算余弦距离，比字面比对更能抓住改写过措辞的雷同段落。 | 库 · Python · Apache-2.0 · ★ 5.0k |
-| [Claude Legal Skill](https://github.com/evolsb/claude-legal-skill) | 合同审查 AI 技能：按 CUAD 风险点清单逐条比对，产出带批注的修改稿，可接 Claude Code 等工具。 | 技能 · MIT · ★ 487 |
+| [Claude Legal Skill](https://github.com/evolsb/claude-legal-skill) | 合同审查 AI 技能：按 CUAD 风险点清单逐条比对，产出带批注的修改稿，可接 Claude Code 等工具。 | 技能 · MIT · ★ 546 |
 
 <sub>共 5 个 · [分类详情](docs/list/compliance.md)</sub>
 
@@ -157,9 +157,9 @@
 | 项目 | 说明 | 信息 |
 | --- | --- | --- |
 | [GmSSL](https://github.com/guanzhi/GmSSL) | 支持 SM2/SM3/SM4/SM9 的国密算法库，命令行与开发接口齐全，做投标文件加解密与签名验签绕不开。 | 库 · C · Apache-2.0 · ★ 6.2k |
-| [开放签](https://github.com/kaifangqian/kaifangqian-base) | 开源电子签章前端：手写签名面板、印章生成、按关键字定位签署位置，能直接搭自己的签章系统。 | 应用 · Vue · AGPL-3.0 · ★ 523 |
+| [开放签](https://github.com/kaifangqian/kaifangqian-base) | 开源电子签章前端：手写签名面板、印章生成、按关键字定位签署位置，能直接搭自己的签章系统。 | 应用 · Vue · AGPL-3.0 · ★ 541 |
 | [OFD Reader & Writer](https://github.com/Trisia/ofdrw) | 国产版式文档 OFD 的读写与签章库，政府采购与交易平台大量用 OFD 出中标通知书，PDF 库替代不了。 | 库 · Java · MIT · ★ 1.9k |
-| [Mini Contract](https://s.leepm.com) | 可私有化部署的电子合同平台，一套代码同时对接腾讯电子签、法大大、君子签等多家签章服务。 | 服务 · JavaScript · unknown · ★ 325 |
+| [Mini Contract](https://s.leepm.com) | 可私有化部署的电子合同平台，一套代码同时对接腾讯电子签、法大大、君子签等多家签章服务。 | 服务 · JavaScript · unknown · ★ 336 |
 
 <sub>共 4 个 · [分类详情](docs/list/esign-crypto.md)</sub>
 
@@ -169,10 +169,10 @@
 
 | 项目 | 说明 | 信息 |
 | --- | --- | --- |
-| [OpenProject](https://www.openproject.org/) | 功能最接近商业项目管理套件的开源方案，甘特图、里程碑、预算与工时都在，可自部署在自有服务器上。 | 服务 · Ruby · GPL-3.0 · ★ 16.8k |
+| [OpenProject](https://www.openproject.org/) | 功能最接近商业项目管理套件的开源方案，甘特图、里程碑、预算与工时都在，可自部署在自有服务器上。 | 服务 · Ruby · GPL-3.0 · ★ 18.6k |
 | [GanttProject](https://www.ganttproject.biz/) | 桌面端甘特图工具，能导出 PDF 与 MS Project 格式，轻量、离线可用，做投标文件的进度计划附图表很顺手。 | 应用 · Java · GPL-3.0 · ★ 1.1k |
 | [Redmine](https://www.redmine.org/) | 老牌开源项目跟踪系统，问题单、工时、文档与 Wiki 齐全，插件生态大，适合做投标项目的协同台账。 | 服务 · Ruby · GPL-2.0 · ★ 6.1k |
-| [ONLYOFFICE DocumentServer](https://www.onlyoffice.com/) | 可自部署的在线 Office 套件，文档/表格/演示多人协同编辑且与 docx/xlsx 高度兼容，适合内网做标书协同。 | 服务 · C++ / JavaScript · AGPL-3.0 · ★ 7.1k |
+| [ONLYOFFICE DocumentServer](https://www.onlyoffice.com/) | 可自部署的在线 Office 套件，文档/表格/演示多人协同编辑且与 docx/xlsx 高度兼容，适合内网做标书协同。 | 服务 · C++ / JavaScript · AGPL-3.0 · ★ 7.2k |
 
 <sub>共 4 个 · [分类详情](docs/list/project-mgmt.md)</sub>
 
@@ -182,12 +182,12 @@
 
 | 项目 | 说明 | 信息 |
 | --- | --- | --- |
-| [RAGFlow](https://ragflow.io/) | 带深度文档解析的 RAG 引擎，能直接吃 PDF/Word 做切片与检索，适合搭招标文件与法规库的问答系统。 | 服务 · Python · Apache-2.0 · ★ 93.0k |
-| [Dify](https://dify.ai/) | 可视化的大模型应用编排平台，拖拽就能搭出「读招标文件 → 抽资格条件 → 生成响应清单」的工作流。 | 服务 · TypeScript / Python · Apache-2.0（附加条款） · ★ 159.9k |
-| [LlamaIndex](https://docs.llamaindex.ai/) | 面向私有数据的检索增强框架，把招标文件、法规、历史标书建成可查询索引，是自建问答系统的常用起点。 | 库 · Python · MIT · ★ 52.7k |
-| [Apache ECharts](https://echarts.apache.org/) | 成熟的中文友好图表库，把中标金额、区域分布、竞争对手胜率做成看板，一小时能出可用原型。 | 库 · TypeScript · Apache-2.0 · ★ 67.6k |
+| [RAGFlow](https://ragflow.io/) | 带深度文档解析的 RAG 引擎，能直接吃 PDF/Word 做切片与检索，适合搭招标文件与法规库的问答系统。 | 服务 · Python · Apache-2.0 · ★ 96.1k |
+| [Dify](https://dify.ai/) | 可视化的大模型应用编排平台，拖拽就能搭出「读招标文件 → 抽资格条件 → 生成响应清单」的工作流。 | 服务 · TypeScript / Python · Apache-2.0（附加条款） · ★ 163.9k |
+| [LlamaIndex](https://docs.llamaindex.ai/) | 面向私有数据的检索增强框架，把招标文件、法规、历史标书建成可查询索引，是自建问答系统的常用起点。 | 库 · Python · MIT · ★ 53.4k |
+| [Apache ECharts](https://echarts.apache.org/) | 成熟的中文友好图表库，把中标金额、区域分布、竞争对手胜率做成看板，一小时能出可用原型。 | 库 · TypeScript · Apache-2.0 · ★ 68.1k |
 | [AntV G6](https://g6.antv.antgroup.com/) | 图可视化引擎，适合把「投标人—联系人—地址—中标项目」画成关系网络，围串标线索一眼看得出来。 | 库 · TypeScript · MIT · ★ 12.4k |
-| [funNLP](https://zhuanlan.zhihu.com/yangyangfuture) | 中文 NLP 资源总索引：词表、敏感词库、实体抽取工具、相似度算法与语料，做中文文本处理先翻这里。 | 资源 · Python · unknown · ★ 84.2k |
+| [funNLP](https://zhuanlan.zhihu.com/yangyangfuture) | 中文 NLP 资源总索引：词表、敏感词库、实体抽取工具、相似度算法与语料，做中文文本处理先翻这里。 | 资源 · Python · unknown · ★ 85.3k |
 
 <sub>共 6 个 · [分类详情](docs/list/data-ai.md)</sub>
 
@@ -197,9 +197,9 @@
 
 | 项目 | 说明 | 信息 |
 | --- | --- | --- |
-| [QGIS](https://qgis.org/) | 桌面 GIS 的事实标准，看地形、算运距、画工地范围、做场平分析都在里面完成，插件可脚本化。 | 应用 · C++ / Python · GPL-2.0 · ★ 14.7k |
-| [Cesium](https://cesium.com/platform/cesiumjs/) | 浏览器里的三维地球引擎，能把 BIM 模型叠到真实地形上，适合做方案汇报与场地三维展示。 | 库 · JavaScript · Apache-2.0 · ★ 15.9k |
-| [OpenLayers](https://openlayers.org/) | 二维地图前端库，能对接各种瓦片与 WMS 服务，做项目分布地图与行政区划钻取足够稳。 | 库 · JavaScript · BSD-2-Clause · ★ 12.6k |
+| [QGIS](https://qgis.org/) | 桌面 GIS 的事实标准，看地形、算运距、画工地范围、做场平分析都在里面完成，插件可脚本化。 | 应用 · C++ / Python · GPL-2.0 · ★ 15.1k |
+| [Cesium](https://cesium.com/platform/cesiumjs/) | 浏览器里的三维地球引擎，能把 BIM 模型叠到真实地形上，适合做方案汇报与场地三维展示。 | 库 · JavaScript · Apache-2.0 · ★ 16.1k |
+| [OpenLayers](https://openlayers.org/) | 二维地图前端库，能对接各种瓦片与 WMS 服务，做项目分布地图与行政区划钻取足够稳。 | 库 · JavaScript · BSD-2-Clause · ★ 12.7k |
 
 <sub>共 3 个 · [分类详情](docs/list/geo-space.md)</sub>
 
@@ -209,11 +209,11 @@
 
 | 项目 | 说明 | 信息 |
 | --- | --- | --- |
-| [OCRmyPDF](https://ocrmypdf.readthedocs.io/) | 给扫描版 PDF 补一层可搜索的文字，原件外观不变；扫描标书加文字层后就能全文检索与复制。 | 命令行 · Python · MPL-2.0 · ★ 35.2k |
+| [OCRmyPDF](https://ocrmypdf.readthedocs.io/) | 给扫描版 PDF 补一层可搜索的文字，原件外观不变；扫描标书加文字层后就能全文检索与复制。 | 命令行 · Python · MPL-2.0 · ★ 35.6k |
 | [SheetJS](https://sheetjs.com/) | 跨端电子表格读写库，能把 xlsx 当数据库一样解析和生成，用来对接清单报价表、投标报价汇总表特别省事。 | 库 · JavaScript · Apache-2.0 · ★ 36.3k |
-| [Univer](https://univer.ai/) | 可嵌入的在线表格与文档引擎，支持公式、协同与导入导出，适合在系统里直接打开并编辑报价表。 | 库 · TypeScript · Apache-2.0 · ★ 22.8k |
-| [qpdf](https://qpdf.readthedocs.io/) | PDF 结构级处理工具，无损合并拆分、旋转页面、加密解密、修复损坏文件，批量整理标书附件很可靠。 | 命令行 · C++ · Apache-2.0 · ★ 5.5k |
-| [flyfish file-viewer](https://file-viewer.app) | 纯前端预览 275+ 种文件：Office、PDF、OFD、CAD、3D、压缩包，不需要服务端转换。 | 库 · TypeScript · Apache-2.0 · ★ 2.7k |
+| [Univer](https://univer.ai/) | 可嵌入的在线表格与文档引擎，支持公式、协同与导入导出，适合在系统里直接打开并编辑报价表。 | 库 · TypeScript · Apache-2.0 · ★ 32.8k |
+| [qpdf](https://qpdf.readthedocs.io/) | PDF 结构级处理工具，无损合并拆分、旋转页面、加密解密、修复损坏文件，批量整理标书附件很可靠。 | 命令行 · C++ · Apache-2.0 · ★ 5.7k |
+| [flyfish file-viewer](https://file-viewer.app) | 纯前端预览 275+ 种文件：Office、PDF、OFD、CAD、3D、压缩包，不需要服务端转换。 | 库 · TypeScript · Apache-2.0 · ★ 3.4k |
 
 <sub>共 5 个 · [分类详情](docs/list/office-toolkit.md)</sub>
 
@@ -225,9 +225,10 @@
 | --- | --- | --- |
 | [IFC 标准（ISO 16739）](https://standards.buildingsmart.org/IFC/) | BIM 数据交换的国际标准，也是算量、模型审查、构件编码所有工作的共同语言；做 BIM 相关开发必须读一遍。 | 规范 · buildingSMART 许可 |
 | [OSArch 社区](https://osarch.org/) | 开源建筑与工程（AEC）领域的中立社区，汇集开源工具评测、项目索引与从业者讨论，找「有没有开源替代」先来这里。 | 资源 · unknown |
-| [buildingSMART 认证样例数据](https://github.com/buildingSMART/Certification-datasets) | buildingSMART 官方 IFC 认证样例：各版本 schema、各格式的真实模型，测解析器就拿它当基准。 | 数据集 · NOASSERTION · ★ 363 |
+| [buildingSMART 认证样例数据](https://github.com/buildingSMART/Certification-datasets) | buildingSMART 官方 IFC 认证样例：各版本 schema、各格式的真实模型，测解析器就拿它当基准。 | 数据集 · NOASSERTION · ★ 384 |
+| [Bid/No-Bid Decision Checklist](https://github.com/1297ABY5/bid-no-bid-decision-checklist) | 投标前判断是否值得投的 Markdown 清单：先做 5 项一票否决检查，再对 12 项加权标准按 1–5 分打分，按阈值得出 GO、CONDITIONAL 或 NO-GO，并记录决策理由。 | 数据集 · Markdown · MIT |
 
-<sub>共 3 个 · [分类详情](docs/list/learning.md)</sub>
+<sub>共 4 个 · [分类详情](docs/list/learning.md)</sub>
 <!-- END GENERATED: lists -->
 
 ---
